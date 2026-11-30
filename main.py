@@ -5,6 +5,7 @@ missing a deadline, for make.fun's "The Funniest Deadline Excuse"
 bounty. Stdlib only, no network, no clock, no randomness: two runs
 write byte-identical output.
 """
+# Output contract: entry.txt holds the line plus one trailing newline (101 bytes total).
 
 import os
 
